@@ -14,6 +14,7 @@ def home():
             <h1>Welcome to My DevOps Project!</h1>
             <h2>Jenkins + Docker + GitHub</h2>
             <p>Automated CI/CD deployment is working!</p>
+            <p>This is my second project</p>
         </body>
     </html>
     """
